@@ -578,6 +578,7 @@ host-suffix, business.page, proxy
 host-suffix, businessinsider.com, proxy
 host-suffix, businesstoday.com.tw, proxy
 host-suffix, busu.org, proxy
+host-suffix, buygpt.pro, proxy
 host-suffix, buzzorange.com, proxy
 host-suffix, buzzsprout.com, proxy
 host-suffix, bvpn.com, proxy
@@ -817,6 +818,7 @@ host-suffix, codeshare.io, proxy
 host-suffix, codeskulptor.org, proxy
 host-suffix, cofacts.tw, proxy
 host-suffix, coffeemanga.to, proxy
+host-suffix, cohere.com, proxy
 host-suffix, coinbase.com, proxy
 host-suffix, coinbene.com, proxy
 host-suffix, coinex.com, proxy
