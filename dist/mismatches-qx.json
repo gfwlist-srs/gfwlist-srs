@@ -7543,7 +7543,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3472"
+   "3473"
   ],
   "precision": [
    "widened"
@@ -7555,7 +7555,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3472"
+   "3473"
   ],
   "precision": [
    "widened"
@@ -11191,7 +11191,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4116"
+   "4117"
   ],
   "precision": [
    "widened"
@@ -11203,7 +11203,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4116"
+   "4117"
   ],
   "precision": [
    "widened"
@@ -17239,7 +17239,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3127"
+   "3128"
   ],
   "precision": [
    "widened"
@@ -17251,7 +17251,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3127"
+   "3128"
   ],
   "precision": [
    "widened"
@@ -40662,6 +40662,22 @@
   "precision": []
  },
  {
+  "url": "http://mobilism.org.evil-example.com/",
+  "engine": "adblock",
+  "oracle": true,
+  "sim": false,
+  "responsible": [],
+  "precision": []
+ },
+ {
+  "url": "http://mobilism.org.evil-example.com/",
+  "engine": "adblockparser",
+  "oracle": true,
+  "sim": false,
+  "responsible": [],
+  "precision": []
+ },
+ {
   "url": "http://moby.to.evil-example.com/",
   "engine": "adblock",
   "oracle": true,
@@ -49907,7 +49923,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3470"
+   "3471"
   ],
   "precision": [
    "widened"
@@ -49919,7 +49935,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3470"
+   "3471"
   ],
   "precision": [
    "widened"
@@ -49931,7 +49947,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3470"
+   "3471"
   ],
   "precision": [
    "widened"
@@ -49943,7 +49959,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3470"
+   "3471"
   ],
   "precision": [
    "widened"
@@ -52323,7 +52339,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3616"
+   "3617"
   ],
   "precision": [
    "approximated"
@@ -52335,7 +52351,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3616"
+   "3617"
   ],
   "precision": [
    "approximated"
@@ -52347,7 +52363,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3616"
+   "3617"
   ],
   "precision": [
    "approximated"
@@ -52359,7 +52375,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3616"
+   "3617"
   ],
   "precision": [
    "approximated"
@@ -52611,7 +52627,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3632"
+   "3633"
   ],
   "precision": [
    "widened"
@@ -52623,7 +52639,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3632"
+   "3633"
   ],
   "precision": [
    "widened"
@@ -52635,7 +52651,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3632"
+   "3633"
   ],
   "precision": [
    "widened"
@@ -52647,7 +52663,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3632"
+   "3633"
   ],
   "precision": [
    "widened"
@@ -57979,7 +57995,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3892"
+   "3893"
   ],
   "precision": [
    "widened"
@@ -57991,7 +58007,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3892"
+   "3893"
   ],
   "precision": [
    "widened"
@@ -59859,7 +59875,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4079"
+   "4080"
   ],
   "precision": [
    "widened"
@@ -59871,7 +59887,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4079"
+   "4080"
   ],
   "precision": [
    "widened"
@@ -61339,7 +61355,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4048"
+   "4049"
   ],
   "precision": [
    "approximated"
@@ -61351,7 +61367,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4048"
+   "4049"
   ],
   "precision": [
    "approximated"
@@ -61363,7 +61379,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4048"
+   "4049"
   ],
   "precision": [
    "approximated"
@@ -61375,7 +61391,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4048"
+   "4049"
   ],
   "precision": [
    "approximated"
@@ -62403,7 +62419,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4100",
+   "4101",
    "||typepad.com"
   ],
   "precision": [
@@ -62416,7 +62432,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4100",
+   "4101",
    "||typepad.com"
   ],
   "precision": [
@@ -63717,7 +63733,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4170"
+   "4171"
   ],
   "precision": [
    "widened"
@@ -63729,7 +63745,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4170"
+   "4171"
   ],
   "precision": [
    "widened"
@@ -65541,7 +65557,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -65553,7 +65569,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -65565,7 +65581,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -65577,7 +65593,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -65589,7 +65605,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -65601,7 +65617,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -65613,7 +65629,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -65625,7 +65641,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -65637,7 +65653,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -65649,7 +65665,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -67829,7 +67845,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4365"
+   "4366"
   ],
   "precision": [
    "widened"
@@ -67841,7 +67857,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4365"
+   "4366"
   ],
   "precision": [
    "widened"
@@ -67853,7 +67869,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4365"
+   "4366"
   ],
   "precision": [
    "widened"
@@ -67865,7 +67881,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4365"
+   "4366"
   ],
   "precision": [
    "widened"
@@ -75061,7 +75077,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3472"
+   "3473"
   ],
   "precision": [
    "widened"
@@ -75073,7 +75089,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3472"
+   "3473"
   ],
   "precision": [
    "widened"
@@ -75101,7 +75117,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4039"
+   "4040"
   ],
   "precision": [
    "approximated"
@@ -75113,7 +75129,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4039"
+   "4040"
   ],
   "precision": [
    "approximated"
@@ -77821,7 +77837,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3499"
+   "3500"
   ],
   "precision": [
    "approximated"
@@ -77833,7 +77849,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3499"
+   "3500"
   ],
   "precision": [
    "approximated"
@@ -78277,7 +78293,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4116"
+   "4117"
   ],
   "precision": [
    "widened"
@@ -78289,7 +78305,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4116"
+   "4117"
   ],
   "precision": [
    "widened"
@@ -79757,7 +79773,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3639"
+   "3640"
   ],
   "precision": [
    "approximated"
@@ -79769,7 +79785,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3639"
+   "3640"
   ],
   "precision": [
    "approximated"
@@ -81893,7 +81909,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4056"
+   "4057"
   ],
   "precision": [
    "approximated"
@@ -81905,7 +81921,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4056"
+   "4057"
   ],
   "precision": [
    "approximated"
@@ -83725,7 +83741,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3127"
+   "3128"
   ],
   "precision": [
    "widened"
@@ -83737,7 +83753,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3127"
+   "3128"
   ],
   "precision": [
    "widened"
@@ -94805,7 +94821,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4299"
+   "4300"
   ],
   "precision": [
    "approximated"
@@ -94817,7 +94833,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4299"
+   "4300"
   ],
   "precision": [
    "approximated"
@@ -95669,7 +95685,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3219"
+   "3220"
   ],
   "precision": [
    "approximated"
@@ -95681,7 +95697,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3219"
+   "3220"
   ],
   "precision": [
    "approximated"
@@ -95709,7 +95725,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3220"
+   "3221"
   ],
   "precision": [
    "approximated"
@@ -95721,7 +95737,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3220"
+   "3221"
   ],
   "precision": [
    "approximated"
@@ -102037,7 +102053,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2908"
+   "2909"
   ],
   "precision": [
    "approximated"
@@ -102049,7 +102065,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2908"
+   "2909"
   ],
   "precision": [
    "approximated"
@@ -102205,7 +102221,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2915"
+   "2916"
   ],
   "precision": [
    "approximated"
@@ -102217,7 +102233,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2915"
+   "2916"
   ],
   "precision": [
    "approximated"
@@ -102269,7 +102285,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3221"
+   "3222"
   ],
   "precision": [
    "approximated"
@@ -102281,7 +102297,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3221"
+   "3222"
   ],
   "precision": [
    "approximated"
@@ -102509,7 +102525,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2921"
+   "2922"
   ],
   "precision": [
    "approximated"
@@ -102521,7 +102537,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2921"
+   "2922"
   ],
   "precision": [
    "approximated"
@@ -103269,7 +103285,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2958"
+   "2959"
   ],
   "precision": [
    "approximated"
@@ -103281,7 +103297,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2958"
+   "2959"
   ],
   "precision": [
    "approximated"
@@ -103477,7 +103493,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2970"
+   "2971"
   ],
   "precision": [
    "approximated"
@@ -103489,7 +103505,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2970"
+   "2971"
   ],
   "precision": [
    "approximated"
@@ -103501,7 +103517,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2971"
+   "2972"
   ],
   "precision": [
    "approximated"
@@ -103513,7 +103529,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2971"
+   "2972"
   ],
   "precision": [
    "approximated"
@@ -103984,12 +104000,28 @@
   "precision": []
  },
  {
+  "url": "http://www.mobilism.org.cdn-mirror.net/",
+  "engine": "adblock",
+  "oracle": true,
+  "sim": false,
+  "responsible": [],
+  "precision": []
+ },
+ {
+  "url": "http://www.mobilism.org.cdn-mirror.net/",
+  "engine": "adblockparser",
+  "oracle": true,
+  "sim": false,
+  "responsible": [],
+  "precision": []
+ },
+ {
   "url": "http://www.moby.to/",
   "engine": "adblock",
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2992"
+   "2993"
   ],
   "precision": [
    "approximated"
@@ -104001,7 +104033,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2992"
+   "2993"
   ],
   "precision": [
    "approximated"
@@ -104397,7 +104429,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3011"
+   "3012"
   ],
   "precision": [
    "approximated"
@@ -104409,7 +104441,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3011"
+   "3012"
   ],
   "precision": [
    "approximated"
@@ -104605,7 +104637,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3019"
+   "3020"
   ],
   "precision": [
    "approximated"
@@ -104617,7 +104649,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3019"
+   "3020"
   ],
   "precision": [
    "approximated"
@@ -105373,7 +105405,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3086"
+   "3087"
   ],
   "precision": [
    "approximated"
@@ -105385,7 +105417,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3086"
+   "3087"
   ],
   "precision": [
    "approximated"
@@ -105653,7 +105685,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3097"
+   "3098"
   ],
   "precision": [
    "approximated"
@@ -105665,7 +105697,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3097"
+   "3098"
   ],
   "precision": [
    "approximated"
@@ -106733,7 +106765,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3137"
+   "3138"
   ],
   "precision": [
    "approximated"
@@ -106745,7 +106777,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3137"
+   "3138"
   ],
   "precision": [
    "approximated"
@@ -106773,7 +106805,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3138"
+   "3139"
   ],
   "precision": [
    "approximated"
@@ -106785,7 +106817,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3138"
+   "3139"
   ],
   "precision": [
    "approximated"
@@ -106981,7 +107013,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3150"
+   "3151"
   ],
   "precision": [
    "approximated"
@@ -106993,7 +107025,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3150"
+   "3151"
   ],
   "precision": [
    "approximated"
@@ -107005,7 +107037,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3151"
+   "3152"
   ],
   "precision": [
    "approximated"
@@ -107017,7 +107049,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3151"
+   "3152"
   ],
   "precision": [
    "approximated"
@@ -107373,7 +107405,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3176"
+   "3177"
   ],
   "precision": [
    "approximated"
@@ -107385,7 +107417,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3176"
+   "3177"
   ],
   "precision": [
    "approximated"
@@ -107853,7 +107885,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3488"
+   "3489"
   ],
   "precision": [
    "approximated"
@@ -107865,7 +107897,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3488"
+   "3489"
   ],
   "precision": [
    "approximated"
@@ -107909,7 +107941,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3195"
+   "3196"
   ],
   "precision": [
    "approximated"
@@ -107921,7 +107953,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3195"
+   "3196"
   ],
   "precision": [
    "approximated"
@@ -107933,7 +107965,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3196"
+   "3197"
   ],
   "precision": [
    "approximated"
@@ -107945,7 +107977,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3196"
+   "3197"
   ],
   "precision": [
    "approximated"
@@ -108205,7 +108237,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3204"
+   "3205"
   ],
   "precision": [
    "approximated"
@@ -108217,7 +108249,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3204"
+   "3205"
   ],
   "precision": [
    "approximated"
@@ -108469,7 +108501,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3218"
+   "3219"
   ],
   "precision": [
    "approximated"
@@ -108481,7 +108513,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3218"
+   "3219"
   ],
   "precision": [
    "approximated"
@@ -109149,7 +109181,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3287"
+   "3288"
   ],
   "precision": [
    "approximated"
@@ -109161,7 +109193,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3287"
+   "3288"
   ],
   "precision": [
    "approximated"
@@ -110397,7 +110429,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3355"
+   "3356"
   ],
   "precision": [
    "approximated"
@@ -110409,7 +110441,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3355"
+   "3356"
   ],
   "precision": [
    "approximated"
@@ -110453,7 +110485,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3357"
+   "3358"
   ],
   "precision": [
    "approximated"
@@ -110465,7 +110497,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3357"
+   "3358"
   ],
   "precision": [
    "approximated"
@@ -111613,7 +111645,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3425"
+   "3426"
   ],
   "precision": [
    "approximated"
@@ -111625,7 +111657,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3425"
+   "3426"
   ],
   "precision": [
    "approximated"
@@ -111797,7 +111829,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3441"
+   "3442"
   ],
   "precision": [
    "approximated"
@@ -111809,7 +111841,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3441"
+   "3442"
   ],
   "precision": [
    "approximated"
@@ -112061,7 +112093,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3470"
+   "3471"
   ],
   "precision": [
    "widened"
@@ -112073,7 +112105,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3470"
+   "3471"
   ],
   "precision": [
    "widened"
@@ -112085,7 +112117,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3471"
+   "3472"
   ],
   "precision": [
    "approximated"
@@ -112097,7 +112129,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3471"
+   "3472"
   ],
   "precision": [
    "approximated"
@@ -112381,7 +112413,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3484"
+   "3485"
   ],
   "precision": [
    "approximated"
@@ -112393,7 +112425,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3484"
+   "3485"
   ],
   "precision": [
    "approximated"
@@ -113469,7 +113501,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3538"
+   "3539"
   ],
   "precision": [
    "approximated"
@@ -113481,7 +113513,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3538"
+   "3539"
   ],
   "precision": [
    "approximated"
@@ -113669,7 +113701,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3591"
+   "3592"
   ],
   "precision": [
    "approximated"
@@ -113681,7 +113713,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3591"
+   "3592"
   ],
   "precision": [
    "approximated"
@@ -113845,7 +113877,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3603"
+   "3604"
   ],
   "precision": [
    "approximated"
@@ -113857,7 +113889,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3603"
+   "3604"
   ],
   "precision": [
    "approximated"
@@ -114213,7 +114245,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3616"
+   "3617"
   ],
   "precision": [
    "approximated"
@@ -114225,7 +114257,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3616"
+   "3617"
   ],
   "precision": [
    "approximated"
@@ -114949,7 +114981,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3655"
+   "3656"
   ],
   "precision": [
    "approximated"
@@ -114961,7 +114993,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3655"
+   "3656"
   ],
   "precision": [
    "approximated"
@@ -115421,7 +115453,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -115433,7 +115465,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -115445,7 +115477,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -115457,7 +115489,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -115469,7 +115501,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -115481,7 +115513,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -115853,7 +115885,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3693"
+   "3694"
   ],
   "precision": [
    "approximated"
@@ -115865,7 +115897,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3693"
+   "3694"
   ],
   "precision": [
    "approximated"
@@ -116197,7 +116229,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3710"
+   "3711"
   ],
   "precision": [
    "approximated"
@@ -116209,7 +116241,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3710"
+   "3711"
   ],
   "precision": [
    "approximated"
@@ -116789,7 +116821,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3735"
+   "3736"
   ],
   "precision": [
    "approximated"
@@ -116801,7 +116833,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3735"
+   "3736"
   ],
   "precision": [
    "approximated"
@@ -117005,7 +117037,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3744"
+   "3745"
   ],
   "precision": [
    "approximated"
@@ -117017,7 +117049,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3744"
+   "3745"
   ],
   "precision": [
    "approximated"
@@ -117725,7 +117757,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3775"
+   "3776"
   ],
   "precision": [
    "approximated"
@@ -117737,7 +117769,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3775"
+   "3776"
   ],
   "precision": [
    "approximated"
@@ -117781,7 +117813,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3776"
+   "3777"
   ],
   "precision": [
    "approximated"
@@ -117793,7 +117825,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3776"
+   "3777"
   ],
   "precision": [
    "approximated"
@@ -118133,7 +118165,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3845"
+   "3846"
   ],
   "precision": [
    "approximated"
@@ -118145,7 +118177,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3845"
+   "3846"
   ],
   "precision": [
    "approximated"
@@ -118165,7 +118197,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3847"
+   "3848"
   ],
   "precision": [
    "widened"
@@ -118177,7 +118209,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3847"
+   "3848"
   ],
   "precision": [
    "widened"
@@ -118357,7 +118389,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3856"
+   "3857"
   ],
   "precision": [
    "widened"
@@ -118369,7 +118401,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3856"
+   "3857"
   ],
   "precision": [
    "widened"
@@ -118485,7 +118517,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3862"
+   "3863"
   ],
   "precision": [
    "approximated"
@@ -118497,7 +118529,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3862"
+   "3863"
   ],
   "precision": [
    "approximated"
@@ -118669,7 +118701,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3869"
+   "3870"
   ],
   "precision": [
    "approximated"
@@ -118681,7 +118713,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3869"
+   "3870"
   ],
   "precision": [
    "approximated"
@@ -119349,7 +119381,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3886"
+   "3887"
   ],
   "precision": [
    "approximated"
@@ -119361,7 +119393,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3886"
+   "3887"
   ],
   "precision": [
    "approximated"
@@ -119445,7 +119477,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3892"
+   "3893"
   ],
   "precision": [
    "widened"
@@ -119457,7 +119489,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3892"
+   "3893"
   ],
   "precision": [
    "widened"
@@ -119813,7 +119845,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3908"
+   "3909"
   ],
   "precision": [
    "approximated"
@@ -119825,7 +119857,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3908"
+   "3909"
   ],
   "precision": [
    "approximated"
@@ -120221,7 +120253,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3929"
+   "3930"
   ],
   "precision": [
    "approximated"
@@ -120233,7 +120265,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3929"
+   "3930"
   ],
   "precision": [
    "approximated"
@@ -120293,7 +120325,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3936"
+   "3937"
   ],
   "precision": [
    "approximated"
@@ -120305,7 +120337,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3936"
+   "3937"
   ],
   "precision": [
    "approximated"
@@ -120365,7 +120397,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3937"
+   "3938"
   ],
   "precision": [
    "approximated"
@@ -120377,7 +120409,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3937"
+   "3938"
   ],
   "precision": [
    "approximated"
@@ -120389,7 +120421,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3938"
+   "3939"
   ],
   "precision": [
    "approximated"
@@ -120401,7 +120433,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3938"
+   "3939"
   ],
   "precision": [
    "approximated"
@@ -120973,7 +121005,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3967"
+   "3968"
   ],
   "precision": [
    "approximated"
@@ -120985,7 +121017,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3967"
+   "3968"
   ],
   "precision": [
    "approximated"
@@ -121189,7 +121221,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4079"
+   "4080"
   ],
   "precision": [
    "widened"
@@ -121201,7 +121233,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4079"
+   "4080"
   ],
   "precision": [
    "widened"
@@ -121237,7 +121269,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3979"
+   "3980"
   ],
   "precision": [
    "approximated"
@@ -121249,7 +121281,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3979"
+   "3980"
   ],
   "precision": [
    "approximated"
@@ -121261,7 +121293,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3980"
+   "3981"
   ],
   "precision": [
    "approximated"
@@ -121273,7 +121305,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3980"
+   "3981"
   ],
   "precision": [
    "approximated"
@@ -121349,7 +121381,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3982"
+   "3983"
   ],
   "precision": [
    "approximated"
@@ -121361,7 +121393,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3982"
+   "3983"
   ],
   "precision": [
    "approximated"
@@ -121517,7 +121549,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3987"
+   "3988"
   ],
   "precision": [
    "approximated"
@@ -121529,7 +121561,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3987"
+   "3988"
   ],
   "precision": [
    "approximated"
@@ -121693,7 +121725,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3997"
+   "3998"
   ],
   "precision": [
    "approximated"
@@ -121705,7 +121737,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3997"
+   "3998"
   ],
   "precision": [
    "approximated"
@@ -122149,7 +122181,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4016"
+   "4017"
   ],
   "precision": [
    "approximated"
@@ -122161,7 +122193,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4016"
+   "4017"
   ],
   "precision": [
    "approximated"
@@ -122253,7 +122285,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4019"
+   "4020"
   ],
   "precision": [
    "approximated"
@@ -122265,7 +122297,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4019"
+   "4020"
   ],
   "precision": [
    "approximated"
@@ -122293,7 +122325,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4021"
+   "4022"
   ],
   "precision": [
    "approximated"
@@ -122305,7 +122337,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4021"
+   "4022"
   ],
   "precision": [
    "approximated"
@@ -122453,7 +122485,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4029"
+   "4030"
   ],
   "precision": [
    "approximated"
@@ -122465,7 +122497,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4029"
+   "4030"
   ],
   "precision": [
    "approximated"
@@ -122509,7 +122541,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4040"
+   "4041"
   ],
   "precision": [
    "approximated"
@@ -122521,7 +122553,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4040"
+   "4041"
   ],
   "precision": [
    "approximated"
@@ -122613,7 +122645,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4048"
+   "4049"
   ],
   "precision": [
    "approximated"
@@ -122625,7 +122657,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4048"
+   "4049"
   ],
   "precision": [
    "approximated"
@@ -122653,7 +122685,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4033"
+   "4034"
   ],
   "precision": [
    "approximated"
@@ -122665,7 +122697,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4033"
+   "4034"
   ],
   "precision": [
    "approximated"
@@ -122781,7 +122813,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4055"
+   "4056"
   ],
   "precision": [
    "approximated"
@@ -122793,7 +122825,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4055"
+   "4056"
   ],
   "precision": [
    "approximated"
@@ -122901,7 +122933,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4063"
+   "4064"
   ],
   "precision": [
    "approximated"
@@ -122913,7 +122945,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4063"
+   "4064"
   ],
   "precision": [
    "approximated"
@@ -123021,7 +123053,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4068"
+   "4069"
   ],
   "precision": [
    "approximated"
@@ -123033,7 +123065,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4068"
+   "4069"
   ],
   "precision": [
    "approximated"
@@ -123045,7 +123077,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4069"
+   "4070"
   ],
   "precision": [
    "approximated"
@@ -123057,7 +123089,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4069"
+   "4070"
   ],
   "precision": [
    "approximated"
@@ -123069,7 +123101,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4070"
+   "4071"
   ],
   "precision": [
    "approximated"
@@ -123081,7 +123113,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4070"
+   "4071"
   ],
   "precision": [
    "approximated"
@@ -123509,7 +123541,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4084"
+   "4085"
   ],
   "precision": [
    "approximated"
@@ -123521,7 +123553,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4084"
+   "4085"
   ],
   "precision": [
    "approximated"
@@ -123533,7 +123565,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4096"
+   "4097"
   ],
   "precision": [
    "approximated"
@@ -123545,7 +123577,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4096"
+   "4097"
   ],
   "precision": [
    "approximated"
@@ -123685,7 +123717,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4113"
+   "4114"
   ],
   "precision": [
    "approximated"
@@ -123697,7 +123729,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4113"
+   "4114"
   ],
   "precision": [
    "approximated"
@@ -123925,7 +123957,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4130"
+   "4131"
   ],
   "precision": [
    "approximated"
@@ -123937,7 +123969,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4130"
+   "4131"
   ],
   "precision": [
    "approximated"
@@ -123957,7 +123989,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4132"
+   "4133"
   ],
   "precision": [
    "approximated"
@@ -123969,7 +124001,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4132"
+   "4133"
   ],
   "precision": [
    "approximated"
@@ -123981,7 +124013,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4133"
+   "4134"
   ],
   "precision": [
    "approximated"
@@ -123993,7 +124025,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4133"
+   "4134"
   ],
   "precision": [
    "approximated"
@@ -124205,7 +124237,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4144"
+   "4145"
   ],
   "precision": [
    "approximated"
@@ -124217,7 +124249,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4144"
+   "4145"
   ],
   "precision": [
    "approximated"
@@ -124773,7 +124805,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4170"
+   "4171"
   ],
   "precision": [
    "widened"
@@ -124785,7 +124817,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4170"
+   "4171"
   ],
   "precision": [
    "widened"
@@ -125477,7 +125509,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4210"
+   "4211"
   ],
   "precision": [
    "approximated"
@@ -125489,7 +125521,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4210"
+   "4211"
   ],
   "precision": [
    "approximated"
@@ -125757,7 +125789,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4216"
+   "4217"
   ],
   "precision": [
    "approximated"
@@ -125769,7 +125801,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4216"
+   "4217"
   ],
   "precision": [
    "approximated"
@@ -125917,7 +125949,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4221"
+   "4222"
   ],
   "precision": [
    "approximated"
@@ -125929,7 +125961,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4221"
+   "4222"
   ],
   "precision": [
    "approximated"
@@ -125957,7 +125989,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4224"
+   "4225"
   ],
   "precision": [
    "approximated"
@@ -125969,7 +126001,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4224"
+   "4225"
   ],
   "precision": [
    "approximated"
@@ -126461,7 +126493,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -126473,7 +126505,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -127133,7 +127165,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4303"
+   "4304"
   ],
   "precision": [
    "approximated"
@@ -127145,7 +127177,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4303"
+   "4304"
   ],
   "precision": [
    "approximated"
@@ -127261,7 +127293,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4308"
+   "4309"
   ],
   "precision": [
    "approximated"
@@ -127273,7 +127305,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4308"
+   "4309"
   ],
   "precision": [
    "approximated"
@@ -127293,7 +127325,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4310"
+   "4311"
   ],
   "precision": [
    "approximated"
@@ -127305,7 +127337,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4310"
+   "4311"
   ],
   "precision": [
    "approximated"
@@ -128693,7 +128725,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4386"
+   "4387"
   ],
   "precision": [
    "approximated"
@@ -128705,7 +128737,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4386"
+   "4387"
   ],
   "precision": [
    "approximated"
@@ -129205,7 +129237,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3002"
+   "3003"
   ],
   "precision": [
    "approximated"
@@ -129217,7 +129249,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3002"
+   "3003"
   ],
   "precision": [
    "approximated"
@@ -129253,7 +129285,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3224"
+   "3225"
   ],
   "precision": [
    "approximated"
@@ -129265,7 +129297,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3224"
+   "3225"
   ],
   "precision": [
    "approximated"
@@ -129285,7 +129317,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3584"
+   "3585"
   ],
   "precision": [
    "approximated"
@@ -129297,7 +129329,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3584"
+   "3585"
   ],
   "precision": [
    "approximated"
@@ -129317,7 +129349,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -129329,7 +129361,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -129341,7 +129373,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3847"
+   "3848"
   ],
   "precision": [
    "widened"
@@ -129353,7 +129385,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3847"
+   "3848"
   ],
   "precision": [
    "widened"
@@ -129365,7 +129397,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3856"
+   "3857"
   ],
   "precision": [
    "widened"
@@ -129377,7 +129409,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3856"
+   "3857"
   ],
   "precision": [
    "widened"
@@ -129397,7 +129429,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4302"
+   "4303"
   ],
   "precision": [
    "approximated"
@@ -129409,7 +129441,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4302"
+   "4303"
   ],
   "precision": [
    "approximated"
@@ -129797,7 +129829,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4419"
+   "4420"
   ],
   "precision": [
    "approximated"
@@ -129809,7 +129841,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4419"
+   "4420"
   ],
   "precision": [
    "approximated"
@@ -129933,7 +129965,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4424"
+   "4425"
   ],
   "precision": [
    "approximated"
@@ -129945,7 +129977,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4424"
+   "4425"
   ],
   "precision": [
    "approximated"
@@ -130525,7 +130557,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4441"
+   "4442"
   ],
   "precision": [
    "approximated"
@@ -130537,7 +130569,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4441"
+   "4442"
   ],
   "precision": [
    "approximated"
@@ -130557,7 +130589,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4443"
+   "4444"
   ],
   "precision": [
    "approximated"
@@ -130569,7 +130601,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4443"
+   "4444"
   ],
   "precision": [
    "approximated"
@@ -130885,7 +130917,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4472"
+   "4473"
   ],
   "precision": [
    "approximated"
@@ -130897,7 +130929,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4472"
+   "4473"
   ],
   "precision": [
    "approximated"
@@ -131933,7 +131965,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4527"
+   "4528"
   ],
   "precision": [
    "approximated"
@@ -131945,7 +131977,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4527"
+   "4528"
   ],
   "precision": [
    "approximated"
@@ -131997,7 +132029,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4528"
+   "4529"
   ],
   "precision": [
    "approximated"
@@ -132009,7 +132041,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4528"
+   "4529"
   ],
   "precision": [
    "approximated"
@@ -133551,7 +133583,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4100",
+   "4101",
    "||typepad.com"
   ],
   "precision": [
@@ -133975,7 +134007,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4100",
+   "4101",
    "||typepad.com"
   ],
   "precision": [
@@ -137073,7 +137105,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3472"
+   "3473"
   ],
   "precision": [
    "widened"
@@ -137085,7 +137117,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3472"
+   "3473"
   ],
   "precision": [
    "widened"
@@ -137097,7 +137129,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4039"
+   "4040"
   ],
   "precision": [
    "approximated"
@@ -137109,7 +137141,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4039"
+   "4040"
   ],
   "precision": [
    "approximated"
@@ -137289,7 +137321,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3499"
+   "3500"
   ],
   "precision": [
    "approximated"
@@ -137301,7 +137333,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3499"
+   "3500"
   ],
   "precision": [
    "approximated"
@@ -137361,7 +137393,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4116"
+   "4117"
   ],
   "precision": [
    "widened"
@@ -137373,7 +137405,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4116"
+   "4117"
   ],
   "precision": [
    "widened"
@@ -137529,7 +137561,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3639"
+   "3640"
   ],
   "precision": [
    "approximated"
@@ -137541,7 +137573,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3639"
+   "3640"
   ],
   "precision": [
    "approximated"
@@ -137793,7 +137825,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4056"
+   "4057"
   ],
   "precision": [
    "approximated"
@@ -137805,7 +137837,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4056"
+   "4057"
   ],
   "precision": [
    "approximated"
@@ -137937,7 +137969,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3127"
+   "3128"
   ],
   "precision": [
    "widened"
@@ -137949,7 +137981,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3127"
+   "3128"
   ],
   "precision": [
    "widened"
@@ -138971,7 +139003,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4299"
+   "4300"
   ],
   "precision": [
    "approximated"
@@ -138983,7 +139015,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4299"
+   "4300"
   ],
   "precision": [
    "approximated"
@@ -139043,7 +139075,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3219"
+   "3220"
   ],
   "precision": [
    "approximated"
@@ -139055,7 +139087,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3219"
+   "3220"
   ],
   "precision": [
    "approximated"
@@ -139067,7 +139099,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3220"
+   "3221"
   ],
   "precision": [
    "approximated"
@@ -139079,7 +139111,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3220"
+   "3221"
   ],
   "precision": [
    "approximated"
@@ -139547,7 +139579,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2908"
+   "2909"
   ],
   "precision": [
    "approximated"
@@ -139559,7 +139591,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2908"
+   "2909"
   ],
   "precision": [
    "approximated"
@@ -139571,7 +139603,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2915"
+   "2916"
   ],
   "precision": [
    "approximated"
@@ -139583,7 +139615,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2915"
+   "2916"
   ],
   "precision": [
    "approximated"
@@ -139595,7 +139627,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3221"
+   "3222"
   ],
   "precision": [
    "approximated"
@@ -139607,7 +139639,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3221"
+   "3222"
   ],
   "precision": [
    "approximated"
@@ -139619,7 +139651,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2921"
+   "2922"
   ],
   "precision": [
    "approximated"
@@ -139631,7 +139663,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2921"
+   "2922"
   ],
   "precision": [
    "approximated"
@@ -139643,7 +139675,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2958"
+   "2959"
   ],
   "precision": [
    "approximated"
@@ -139655,7 +139687,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2958"
+   "2959"
   ],
   "precision": [
    "approximated"
@@ -139667,7 +139699,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2970"
+   "2971"
   ],
   "precision": [
    "approximated"
@@ -139679,7 +139711,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2970"
+   "2971"
   ],
   "precision": [
    "approximated"
@@ -139691,7 +139723,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2971"
+   "2972"
   ],
   "precision": [
    "approximated"
@@ -139703,7 +139735,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2971"
+   "2972"
   ],
   "precision": [
    "approximated"
@@ -139763,7 +139795,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2992"
+   "2993"
   ],
   "precision": [
    "approximated"
@@ -139775,7 +139807,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2992"
+   "2993"
   ],
   "precision": [
    "approximated"
@@ -139787,7 +139819,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3011"
+   "3012"
   ],
   "precision": [
    "approximated"
@@ -139799,7 +139831,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3011"
+   "3012"
   ],
   "precision": [
    "approximated"
@@ -139811,7 +139843,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3019"
+   "3020"
   ],
   "precision": [
    "approximated"
@@ -139823,7 +139855,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3019"
+   "3020"
   ],
   "precision": [
    "approximated"
@@ -139835,7 +139867,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3086"
+   "3087"
   ],
   "precision": [
    "approximated"
@@ -139847,7 +139879,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3086"
+   "3087"
   ],
   "precision": [
    "approximated"
@@ -139859,7 +139891,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3097"
+   "3098"
   ],
   "precision": [
    "approximated"
@@ -139871,7 +139903,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3097"
+   "3098"
   ],
   "precision": [
    "approximated"
@@ -139883,7 +139915,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3137"
+   "3138"
   ],
   "precision": [
    "approximated"
@@ -139895,7 +139927,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3137"
+   "3138"
   ],
   "precision": [
    "approximated"
@@ -139907,7 +139939,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3138"
+   "3139"
   ],
   "precision": [
    "approximated"
@@ -139919,7 +139951,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3138"
+   "3139"
   ],
   "precision": [
    "approximated"
@@ -139931,7 +139963,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3150"
+   "3151"
   ],
   "precision": [
    "approximated"
@@ -139943,7 +139975,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3150"
+   "3151"
   ],
   "precision": [
    "approximated"
@@ -139955,7 +139987,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3151"
+   "3152"
   ],
   "precision": [
    "approximated"
@@ -139967,7 +139999,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3151"
+   "3152"
   ],
   "precision": [
    "approximated"
@@ -140003,7 +140035,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3176"
+   "3177"
   ],
   "precision": [
    "approximated"
@@ -140015,7 +140047,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3176"
+   "3177"
   ],
   "precision": [
    "approximated"
@@ -140051,7 +140083,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3488"
+   "3489"
   ],
   "precision": [
    "approximated"
@@ -140063,7 +140095,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3488"
+   "3489"
   ],
   "precision": [
    "approximated"
@@ -140075,7 +140107,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3195"
+   "3196"
   ],
   "precision": [
    "approximated"
@@ -140087,7 +140119,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3195"
+   "3196"
   ],
   "precision": [
    "approximated"
@@ -140099,7 +140131,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3196"
+   "3197"
   ],
   "precision": [
    "approximated"
@@ -140111,7 +140143,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3196"
+   "3197"
   ],
   "precision": [
    "approximated"
@@ -140123,7 +140155,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3204"
+   "3205"
   ],
   "precision": [
    "approximated"
@@ -140135,7 +140167,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3204"
+   "3205"
   ],
   "precision": [
    "approximated"
@@ -140147,7 +140179,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3218"
+   "3219"
   ],
   "precision": [
    "approximated"
@@ -140159,7 +140191,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3218"
+   "3219"
   ],
   "precision": [
    "approximated"
@@ -140171,7 +140203,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3287"
+   "3288"
   ],
   "precision": [
    "approximated"
@@ -140183,7 +140215,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3287"
+   "3288"
   ],
   "precision": [
    "approximated"
@@ -140219,7 +140251,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3355"
+   "3356"
   ],
   "precision": [
    "approximated"
@@ -140231,7 +140263,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3355"
+   "3356"
   ],
   "precision": [
    "approximated"
@@ -140243,7 +140275,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3357"
+   "3358"
   ],
   "precision": [
    "approximated"
@@ -140255,7 +140287,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3357"
+   "3358"
   ],
   "precision": [
    "approximated"
@@ -140267,7 +140299,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3425"
+   "3426"
   ],
   "precision": [
    "approximated"
@@ -140279,7 +140311,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3425"
+   "3426"
   ],
   "precision": [
    "approximated"
@@ -140291,7 +140323,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3441"
+   "3442"
   ],
   "precision": [
    "approximated"
@@ -140303,7 +140335,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3441"
+   "3442"
   ],
   "precision": [
    "approximated"
@@ -140339,7 +140371,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3470"
+   "3471"
   ],
   "precision": [
    "widened"
@@ -140351,7 +140383,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3470"
+   "3471"
   ],
   "precision": [
    "widened"
@@ -140363,7 +140395,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3471"
+   "3472"
   ],
   "precision": [
    "approximated"
@@ -140375,7 +140407,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3471"
+   "3472"
   ],
   "precision": [
    "approximated"
@@ -140387,7 +140419,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3484"
+   "3485"
   ],
   "precision": [
    "approximated"
@@ -140399,7 +140431,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3484"
+   "3485"
   ],
   "precision": [
    "approximated"
@@ -140459,7 +140491,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3538"
+   "3539"
   ],
   "precision": [
    "approximated"
@@ -140471,7 +140503,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3538"
+   "3539"
   ],
   "precision": [
    "approximated"
@@ -140483,7 +140515,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3591"
+   "3592"
   ],
   "precision": [
    "approximated"
@@ -140495,7 +140527,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3591"
+   "3592"
   ],
   "precision": [
    "approximated"
@@ -140507,7 +140539,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3603"
+   "3604"
   ],
   "precision": [
    "approximated"
@@ -140519,7 +140551,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3603"
+   "3604"
   ],
   "precision": [
    "approximated"
@@ -140555,7 +140587,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3616"
+   "3617"
   ],
   "precision": [
    "approximated"
@@ -140567,7 +140599,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3616"
+   "3617"
   ],
   "precision": [
    "approximated"
@@ -140579,7 +140611,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3632"
+   "3633"
   ],
   "precision": [
    "widened"
@@ -140591,7 +140623,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3632"
+   "3633"
   ],
   "precision": [
    "widened"
@@ -140603,7 +140635,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3655"
+   "3656"
   ],
   "precision": [
    "approximated"
@@ -140615,7 +140647,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3655"
+   "3656"
   ],
   "precision": [
    "approximated"
@@ -140651,7 +140683,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3693"
+   "3694"
   ],
   "precision": [
    "approximated"
@@ -140663,7 +140695,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3693"
+   "3694"
   ],
   "precision": [
    "approximated"
@@ -140699,7 +140731,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3710"
+   "3711"
   ],
   "precision": [
    "approximated"
@@ -140711,7 +140743,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3710"
+   "3711"
   ],
   "precision": [
    "approximated"
@@ -140723,7 +140755,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3735"
+   "3736"
   ],
   "precision": [
    "approximated"
@@ -140735,7 +140767,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3735"
+   "3736"
   ],
   "precision": [
    "approximated"
@@ -140747,7 +140779,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3744"
+   "3745"
   ],
   "precision": [
    "approximated"
@@ -140759,7 +140791,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3744"
+   "3745"
   ],
   "precision": [
    "approximated"
@@ -140771,7 +140803,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3775"
+   "3776"
   ],
   "precision": [
    "approximated"
@@ -140783,7 +140815,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3775"
+   "3776"
   ],
   "precision": [
    "approximated"
@@ -140795,7 +140827,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3776"
+   "3777"
   ],
   "precision": [
    "approximated"
@@ -140807,7 +140839,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3776"
+   "3777"
   ],
   "precision": [
    "approximated"
@@ -140819,7 +140851,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3845"
+   "3846"
   ],
   "precision": [
    "approximated"
@@ -140831,7 +140863,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3845"
+   "3846"
   ],
   "precision": [
    "approximated"
@@ -140843,7 +140875,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3862"
+   "3863"
   ],
   "precision": [
    "approximated"
@@ -140855,7 +140887,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3862"
+   "3863"
   ],
   "precision": [
    "approximated"
@@ -140891,7 +140923,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3869"
+   "3870"
   ],
   "precision": [
    "approximated"
@@ -140903,7 +140935,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3869"
+   "3870"
   ],
   "precision": [
    "approximated"
@@ -140915,7 +140947,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3886"
+   "3887"
   ],
   "precision": [
    "approximated"
@@ -140927,7 +140959,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3886"
+   "3887"
   ],
   "precision": [
    "approximated"
@@ -140939,7 +140971,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3892"
+   "3893"
   ],
   "precision": [
    "widened"
@@ -140951,7 +140983,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3892"
+   "3893"
   ],
   "precision": [
    "widened"
@@ -140963,7 +140995,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3908"
+   "3909"
   ],
   "precision": [
    "approximated"
@@ -140975,7 +141007,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3908"
+   "3909"
   ],
   "precision": [
    "approximated"
@@ -140987,7 +141019,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3929"
+   "3930"
   ],
   "precision": [
    "approximated"
@@ -140999,7 +141031,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3929"
+   "3930"
   ],
   "precision": [
    "approximated"
@@ -141011,7 +141043,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3936"
+   "3937"
   ],
   "precision": [
    "approximated"
@@ -141023,18 +141055,6 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3936"
-  ],
-  "precision": [
-   "approximated"
-  ]
- },
- {
-  "url": "https://a.b.tibetansports.org/deep/path?q=1",
-  "engine": "adblock",
-  "oracle": false,
-  "sim": true,
-  "responsible": [
    "3937"
   ],
   "precision": [
@@ -141043,18 +141063,6 @@
  },
  {
   "url": "https://a.b.tibetansports.org/deep/path?q=1",
-  "engine": "adblockparser",
-  "oracle": false,
-  "sim": true,
-  "responsible": [
-   "3937"
-  ],
-  "precision": [
-   "approximated"
-  ]
- },
- {
-  "url": "https://a.b.tibetanwomen.org/deep/path?q=1",
   "engine": "adblock",
   "oracle": false,
   "sim": true,
@@ -141066,7 +141074,7 @@
   ]
  },
  {
-  "url": "https://a.b.tibetanwomen.org/deep/path?q=1",
+  "url": "https://a.b.tibetansports.org/deep/path?q=1",
   "engine": "adblockparser",
   "oracle": false,
   "sim": true,
@@ -141078,12 +141086,36 @@
   ]
  },
  {
+  "url": "https://a.b.tibetanwomen.org/deep/path?q=1",
+  "engine": "adblock",
+  "oracle": false,
+  "sim": true,
+  "responsible": [
+   "3939"
+  ],
+  "precision": [
+   "approximated"
+  ]
+ },
+ {
+  "url": "https://a.b.tibetanwomen.org/deep/path?q=1",
+  "engine": "adblockparser",
+  "oracle": false,
+  "sim": true,
+  "responsible": [
+   "3939"
+  ],
+  "precision": [
+   "approximated"
+  ]
+ },
+ {
   "url": "https://a.b.timdir.com/deep/path?q=1",
   "engine": "adblock",
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3967"
+   "3968"
   ],
   "precision": [
    "approximated"
@@ -141095,7 +141127,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3967"
+   "3968"
   ],
   "precision": [
    "approximated"
@@ -141107,7 +141139,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4079"
+   "4080"
   ],
   "precision": [
    "widened"
@@ -141119,7 +141151,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4079"
+   "4080"
   ],
   "precision": [
    "widened"
@@ -141131,7 +141163,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3979"
+   "3980"
   ],
   "precision": [
    "approximated"
@@ -141143,7 +141175,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3979"
+   "3980"
   ],
   "precision": [
    "approximated"
@@ -141155,7 +141187,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3980"
+   "3981"
   ],
   "precision": [
    "approximated"
@@ -141167,7 +141199,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3980"
+   "3981"
   ],
   "precision": [
    "approximated"
@@ -141179,7 +141211,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3982"
+   "3983"
   ],
   "precision": [
    "approximated"
@@ -141191,7 +141223,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3982"
+   "3983"
   ],
   "precision": [
    "approximated"
@@ -141219,7 +141251,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3987"
+   "3988"
   ],
   "precision": [
    "approximated"
@@ -141231,7 +141263,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3987"
+   "3988"
   ],
   "precision": [
    "approximated"
@@ -141243,7 +141275,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3997"
+   "3998"
   ],
   "precision": [
    "approximated"
@@ -141255,7 +141287,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3997"
+   "3998"
   ],
   "precision": [
    "approximated"
@@ -141291,7 +141323,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4016"
+   "4017"
   ],
   "precision": [
    "approximated"
@@ -141303,7 +141335,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4016"
+   "4017"
   ],
   "precision": [
    "approximated"
@@ -141315,7 +141347,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4019"
+   "4020"
   ],
   "precision": [
    "approximated"
@@ -141327,7 +141359,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4019"
+   "4020"
   ],
   "precision": [
    "approximated"
@@ -141339,7 +141371,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4021"
+   "4022"
   ],
   "precision": [
    "approximated"
@@ -141351,7 +141383,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4021"
+   "4022"
   ],
   "precision": [
    "approximated"
@@ -141363,7 +141395,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4029"
+   "4030"
   ],
   "precision": [
    "approximated"
@@ -141375,7 +141407,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4029"
+   "4030"
   ],
   "precision": [
    "approximated"
@@ -141387,7 +141419,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4031"
+   "4032"
   ],
   "precision": [
    "approximated"
@@ -141399,7 +141431,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4031"
+   "4032"
   ],
   "precision": [
    "approximated"
@@ -141411,7 +141443,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4040"
+   "4041"
   ],
   "precision": [
    "approximated"
@@ -141423,7 +141455,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4040"
+   "4041"
   ],
   "precision": [
    "approximated"
@@ -141435,7 +141467,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4048"
+   "4049"
   ],
   "precision": [
    "approximated"
@@ -141447,7 +141479,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4048"
+   "4049"
   ],
   "precision": [
    "approximated"
@@ -141459,7 +141491,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4033"
+   "4034"
   ],
   "precision": [
    "approximated"
@@ -141471,7 +141503,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4033"
+   "4034"
   ],
   "precision": [
    "approximated"
@@ -141483,7 +141515,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4055"
+   "4056"
   ],
   "precision": [
    "approximated"
@@ -141495,7 +141527,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4055"
+   "4056"
   ],
   "precision": [
    "approximated"
@@ -141507,7 +141539,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4063"
+   "4064"
   ],
   "precision": [
    "approximated"
@@ -141519,7 +141551,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4063"
+   "4064"
   ],
   "precision": [
    "approximated"
@@ -141531,7 +141563,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4068"
+   "4069"
   ],
   "precision": [
    "approximated"
@@ -141543,18 +141575,6 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4068"
-  ],
-  "precision": [
-   "approximated"
-  ]
- },
- {
-  "url": "https://a.b.twiends.com/deep/path?q=1",
-  "engine": "adblock",
-  "oracle": false,
-  "sim": true,
-  "responsible": [
    "4069"
   ],
   "precision": [
@@ -141563,18 +141583,6 @@
  },
  {
   "url": "https://a.b.twiends.com/deep/path?q=1",
-  "engine": "adblockparser",
-  "oracle": false,
-  "sim": true,
-  "responsible": [
-   "4069"
-  ],
-  "precision": [
-   "approximated"
-  ]
- },
- {
-  "url": "https://a.b.twifan.com/deep/path?q=1",
   "engine": "adblock",
   "oracle": false,
   "sim": true,
@@ -141586,7 +141594,7 @@
   ]
  },
  {
-  "url": "https://a.b.twifan.com/deep/path?q=1",
+  "url": "https://a.b.twiends.com/deep/path?q=1",
   "engine": "adblockparser",
   "oracle": false,
   "sim": true,
@@ -141598,12 +141606,36 @@
   ]
  },
  {
+  "url": "https://a.b.twifan.com/deep/path?q=1",
+  "engine": "adblock",
+  "oracle": false,
+  "sim": true,
+  "responsible": [
+   "4071"
+  ],
+  "precision": [
+   "approximated"
+  ]
+ },
+ {
+  "url": "https://a.b.twifan.com/deep/path?q=1",
+  "engine": "adblockparser",
+  "oracle": false,
+  "sim": true,
+  "responsible": [
+   "4071"
+  ],
+  "precision": [
+   "approximated"
+  ]
+ },
+ {
   "url": "https://a.b.twt.tl/deep/path?q=1",
   "engine": "adblock",
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4084"
+   "4085"
   ],
   "precision": [
    "approximated"
@@ -141615,7 +141647,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4084"
+   "4085"
   ],
   "precision": [
    "approximated"
@@ -141627,7 +141659,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4096"
+   "4097"
   ],
   "precision": [
    "approximated"
@@ -141639,7 +141671,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4096"
+   "4097"
   ],
   "precision": [
    "approximated"
@@ -141651,7 +141683,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4100",
+   "4101",
    "||typepad.com"
   ],
   "precision": [
@@ -141688,7 +141720,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4113"
+   "4114"
   ],
   "precision": [
    "approximated"
@@ -141700,7 +141732,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4113"
+   "4114"
   ],
   "precision": [
    "approximated"
@@ -141712,7 +141744,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4130"
+   "4131"
   ],
   "precision": [
    "approximated"
@@ -141724,7 +141756,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4130"
+   "4131"
   ],
   "precision": [
    "approximated"
@@ -141736,7 +141768,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4132"
+   "4133"
   ],
   "precision": [
    "approximated"
@@ -141748,7 +141780,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4132"
+   "4133"
   ],
   "precision": [
    "approximated"
@@ -141760,7 +141792,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4133"
+   "4134"
   ],
   "precision": [
    "approximated"
@@ -141772,7 +141804,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4133"
+   "4134"
   ],
   "precision": [
    "approximated"
@@ -141784,7 +141816,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4144"
+   "4145"
   ],
   "precision": [
    "approximated"
@@ -141796,7 +141828,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4144"
+   "4145"
   ],
   "precision": [
    "approximated"
@@ -141832,7 +141864,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4170"
+   "4171"
   ],
   "precision": [
    "widened"
@@ -141844,7 +141876,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4170"
+   "4171"
   ],
   "precision": [
    "widened"
@@ -141880,7 +141912,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4210"
+   "4211"
   ],
   "precision": [
    "approximated"
@@ -141892,7 +141924,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4210"
+   "4211"
   ],
   "precision": [
    "approximated"
@@ -141904,7 +141936,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4216"
+   "4217"
   ],
   "precision": [
    "approximated"
@@ -141916,7 +141948,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4216"
+   "4217"
   ],
   "precision": [
    "approximated"
@@ -141976,7 +142008,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4221"
+   "4222"
   ],
   "precision": [
    "approximated"
@@ -141988,7 +142020,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4221"
+   "4222"
   ],
   "precision": [
    "approximated"
@@ -142000,7 +142032,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4224"
+   "4225"
   ],
   "precision": [
    "approximated"
@@ -142012,7 +142044,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4224"
+   "4225"
   ],
   "precision": [
    "approximated"
@@ -142024,7 +142056,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -142036,7 +142068,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -142048,7 +142080,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4303"
+   "4304"
   ],
   "precision": [
    "approximated"
@@ -142060,7 +142092,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4303"
+   "4304"
   ],
   "precision": [
    "approximated"
@@ -142072,7 +142104,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4308"
+   "4309"
   ],
   "precision": [
    "approximated"
@@ -142084,7 +142116,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4308"
+   "4309"
   ],
   "precision": [
    "approximated"
@@ -142096,7 +142128,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4310"
+   "4311"
   ],
   "precision": [
    "approximated"
@@ -142108,7 +142140,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4310"
+   "4311"
   ],
   "precision": [
    "approximated"
@@ -142144,7 +142176,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4365"
+   "4366"
   ],
   "precision": [
    "widened"
@@ -142156,7 +142188,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4365"
+   "4366"
   ],
   "precision": [
    "widened"
@@ -142168,7 +142200,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4386"
+   "4387"
   ],
   "precision": [
    "approximated"
@@ -142180,7 +142212,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4386"
+   "4387"
   ],
   "precision": [
    "approximated"
@@ -142432,7 +142464,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3002"
+   "3003"
   ],
   "precision": [
    "approximated"
@@ -142444,7 +142476,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3002"
+   "3003"
   ],
   "precision": [
    "approximated"
@@ -142456,7 +142488,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3224"
+   "3225"
   ],
   "precision": [
    "approximated"
@@ -142468,7 +142500,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3224"
+   "3225"
   ],
   "precision": [
    "approximated"
@@ -142480,7 +142512,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3584"
+   "3585"
   ],
   "precision": [
    "approximated"
@@ -142492,7 +142524,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3584"
+   "3585"
   ],
   "precision": [
    "approximated"
@@ -142504,7 +142536,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -142516,7 +142548,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -142528,7 +142560,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3847"
+   "3848"
   ],
   "precision": [
    "widened"
@@ -142540,7 +142572,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3847"
+   "3848"
   ],
   "precision": [
    "widened"
@@ -142552,7 +142584,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3856"
+   "3857"
   ],
   "precision": [
    "widened"
@@ -142564,7 +142596,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3856"
+   "3857"
   ],
   "precision": [
    "widened"
@@ -142576,7 +142608,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4302"
+   "4303"
   ],
   "precision": [
    "approximated"
@@ -142588,7 +142620,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4302"
+   "4303"
   ],
   "precision": [
    "approximated"
@@ -142624,7 +142656,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4419"
+   "4420"
   ],
   "precision": [
    "approximated"
@@ -142636,7 +142668,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4419"
+   "4420"
   ],
   "precision": [
    "approximated"
@@ -142648,7 +142680,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4424"
+   "4425"
   ],
   "precision": [
    "approximated"
@@ -142660,7 +142692,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4424"
+   "4425"
   ],
   "precision": [
    "approximated"
@@ -142672,7 +142704,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4441"
+   "4442"
   ],
   "precision": [
    "approximated"
@@ -142684,7 +142716,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4441"
+   "4442"
   ],
   "precision": [
    "approximated"
@@ -142696,7 +142728,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4443"
+   "4444"
   ],
   "precision": [
    "approximated"
@@ -142708,7 +142740,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4443"
+   "4444"
   ],
   "precision": [
    "approximated"
@@ -142720,7 +142752,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4472"
+   "4473"
   ],
   "precision": [
    "approximated"
@@ -142732,7 +142764,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4472"
+   "4473"
   ],
   "precision": [
    "approximated"
@@ -142744,7 +142776,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4527"
+   "4528"
   ],
   "precision": [
    "approximated"
@@ -142756,7 +142788,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4527"
+   "4528"
   ],
   "precision": [
    "approximated"
@@ -142768,7 +142800,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4528"
+   "4529"
   ],
   "precision": [
    "approximated"
@@ -142780,7 +142812,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4528"
+   "4529"
   ],
   "precision": [
    "approximated"
@@ -143405,7 +143437,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3472"
+   "3473"
   ],
   "precision": [
    "widened"
@@ -143417,7 +143449,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3472"
+   "3473"
   ],
   "precision": [
    "widened"
@@ -143429,7 +143461,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4039"
+   "4040"
   ],
   "precision": [
    "approximated"
@@ -143441,7 +143473,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4039"
+   "4040"
   ],
   "precision": [
    "approximated"
@@ -143621,7 +143653,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3499"
+   "3500"
   ],
   "precision": [
    "approximated"
@@ -143633,7 +143665,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3499"
+   "3500"
   ],
   "precision": [
    "approximated"
@@ -143693,7 +143725,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4116"
+   "4117"
   ],
   "precision": [
    "widened"
@@ -143705,7 +143737,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4116"
+   "4117"
   ],
   "precision": [
    "widened"
@@ -143837,7 +143869,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3639"
+   "3640"
   ],
   "precision": [
    "approximated"
@@ -143849,7 +143881,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3639"
+   "3640"
   ],
   "precision": [
    "approximated"
@@ -144101,7 +144133,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4056"
+   "4057"
   ],
   "precision": [
    "approximated"
@@ -144113,7 +144145,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4056"
+   "4057"
   ],
   "precision": [
    "approximated"
@@ -144245,7 +144277,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3127"
+   "3128"
   ],
   "precision": [
    "widened"
@@ -144257,7 +144289,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3127"
+   "3128"
   ],
   "precision": [
    "widened"
@@ -145255,7 +145287,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4299"
+   "4300"
   ],
   "precision": [
    "approximated"
@@ -145267,7 +145299,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4299"
+   "4300"
   ],
   "precision": [
    "approximated"
@@ -145327,7 +145359,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3219"
+   "3220"
   ],
   "precision": [
    "approximated"
@@ -145339,7 +145371,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3219"
+   "3220"
   ],
   "precision": [
    "approximated"
@@ -145351,7 +145383,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3220"
+   "3221"
   ],
   "precision": [
    "approximated"
@@ -145363,7 +145395,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3220"
+   "3221"
   ],
   "precision": [
    "approximated"
@@ -145831,7 +145863,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2908"
+   "2909"
   ],
   "precision": [
    "approximated"
@@ -145843,7 +145875,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2908"
+   "2909"
   ],
   "precision": [
    "approximated"
@@ -145855,7 +145887,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2915"
+   "2916"
   ],
   "precision": [
    "approximated"
@@ -145867,7 +145899,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2915"
+   "2916"
   ],
   "precision": [
    "approximated"
@@ -145879,7 +145911,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3221"
+   "3222"
   ],
   "precision": [
    "approximated"
@@ -145891,7 +145923,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3221"
+   "3222"
   ],
   "precision": [
    "approximated"
@@ -145903,7 +145935,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2921"
+   "2922"
   ],
   "precision": [
    "approximated"
@@ -145915,7 +145947,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2921"
+   "2922"
   ],
   "precision": [
    "approximated"
@@ -145927,7 +145959,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2958"
+   "2959"
   ],
   "precision": [
    "approximated"
@@ -145939,7 +145971,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2958"
+   "2959"
   ],
   "precision": [
    "approximated"
@@ -145951,7 +145983,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2970"
+   "2971"
   ],
   "precision": [
    "approximated"
@@ -145963,7 +145995,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2970"
+   "2971"
   ],
   "precision": [
    "approximated"
@@ -145975,7 +146007,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2971"
+   "2972"
   ],
   "precision": [
    "approximated"
@@ -145987,7 +146019,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2971"
+   "2972"
   ],
   "precision": [
    "approximated"
@@ -146047,7 +146079,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2992"
+   "2993"
   ],
   "precision": [
    "approximated"
@@ -146059,7 +146091,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "2992"
+   "2993"
   ],
   "precision": [
    "approximated"
@@ -146071,7 +146103,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3011"
+   "3012"
   ],
   "precision": [
    "approximated"
@@ -146083,7 +146115,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3011"
+   "3012"
   ],
   "precision": [
    "approximated"
@@ -146095,7 +146127,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3019"
+   "3020"
   ],
   "precision": [
    "approximated"
@@ -146107,7 +146139,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3019"
+   "3020"
   ],
   "precision": [
    "approximated"
@@ -146119,7 +146151,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3086"
+   "3087"
   ],
   "precision": [
    "approximated"
@@ -146131,7 +146163,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3086"
+   "3087"
   ],
   "precision": [
    "approximated"
@@ -146143,7 +146175,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3097"
+   "3098"
   ],
   "precision": [
    "approximated"
@@ -146155,7 +146187,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3097"
+   "3098"
   ],
   "precision": [
    "approximated"
@@ -146167,7 +146199,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3137"
+   "3138"
   ],
   "precision": [
    "approximated"
@@ -146179,7 +146211,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3137"
+   "3138"
   ],
   "precision": [
    "approximated"
@@ -146191,7 +146223,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3138"
+   "3139"
   ],
   "precision": [
    "approximated"
@@ -146203,7 +146235,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3138"
+   "3139"
   ],
   "precision": [
    "approximated"
@@ -146215,7 +146247,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3150"
+   "3151"
   ],
   "precision": [
    "approximated"
@@ -146227,7 +146259,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3150"
+   "3151"
   ],
   "precision": [
    "approximated"
@@ -146239,7 +146271,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3151"
+   "3152"
   ],
   "precision": [
    "approximated"
@@ -146251,7 +146283,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3151"
+   "3152"
   ],
   "precision": [
    "approximated"
@@ -146287,7 +146319,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3176"
+   "3177"
   ],
   "precision": [
    "approximated"
@@ -146299,7 +146331,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3176"
+   "3177"
   ],
   "precision": [
    "approximated"
@@ -146335,7 +146367,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3488"
+   "3489"
   ],
   "precision": [
    "approximated"
@@ -146347,7 +146379,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3488"
+   "3489"
   ],
   "precision": [
    "approximated"
@@ -146359,7 +146391,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3195"
+   "3196"
   ],
   "precision": [
    "approximated"
@@ -146371,7 +146403,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3195"
+   "3196"
   ],
   "precision": [
    "approximated"
@@ -146383,7 +146415,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3196"
+   "3197"
   ],
   "precision": [
    "approximated"
@@ -146395,7 +146427,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3196"
+   "3197"
   ],
   "precision": [
    "approximated"
@@ -146407,7 +146439,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3204"
+   "3205"
   ],
   "precision": [
    "approximated"
@@ -146419,7 +146451,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3204"
+   "3205"
   ],
   "precision": [
    "approximated"
@@ -146431,7 +146463,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3218"
+   "3219"
   ],
   "precision": [
    "approximated"
@@ -146443,7 +146475,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3218"
+   "3219"
   ],
   "precision": [
    "approximated"
@@ -146455,7 +146487,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3287"
+   "3288"
   ],
   "precision": [
    "approximated"
@@ -146467,7 +146499,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3287"
+   "3288"
   ],
   "precision": [
    "approximated"
@@ -146503,7 +146535,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3355"
+   "3356"
   ],
   "precision": [
    "approximated"
@@ -146515,7 +146547,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3355"
+   "3356"
   ],
   "precision": [
    "approximated"
@@ -146527,7 +146559,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3357"
+   "3358"
   ],
   "precision": [
    "approximated"
@@ -146539,7 +146571,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3357"
+   "3358"
   ],
   "precision": [
    "approximated"
@@ -146551,7 +146583,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3425"
+   "3426"
   ],
   "precision": [
    "approximated"
@@ -146563,7 +146595,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3425"
+   "3426"
   ],
   "precision": [
    "approximated"
@@ -146575,7 +146607,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3441"
+   "3442"
   ],
   "precision": [
    "approximated"
@@ -146587,7 +146619,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3441"
+   "3442"
   ],
   "precision": [
    "approximated"
@@ -146623,7 +146655,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3471"
+   "3472"
   ],
   "precision": [
    "approximated"
@@ -146635,7 +146667,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3471"
+   "3472"
   ],
   "precision": [
    "approximated"
@@ -146647,7 +146679,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3484"
+   "3485"
   ],
   "precision": [
    "approximated"
@@ -146659,7 +146691,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3484"
+   "3485"
   ],
   "precision": [
    "approximated"
@@ -146695,7 +146727,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3538"
+   "3539"
   ],
   "precision": [
    "approximated"
@@ -146707,7 +146739,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3538"
+   "3539"
   ],
   "precision": [
    "approximated"
@@ -146719,7 +146751,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3591"
+   "3592"
   ],
   "precision": [
    "approximated"
@@ -146731,7 +146763,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3591"
+   "3592"
   ],
   "precision": [
    "approximated"
@@ -146743,7 +146775,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3603"
+   "3604"
   ],
   "precision": [
    "approximated"
@@ -146755,7 +146787,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3603"
+   "3604"
   ],
   "precision": [
    "approximated"
@@ -146791,7 +146823,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3632"
+   "3633"
   ],
   "precision": [
    "widened"
@@ -146803,7 +146835,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3632"
+   "3633"
   ],
   "precision": [
    "widened"
@@ -146815,7 +146847,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3655"
+   "3656"
   ],
   "precision": [
    "approximated"
@@ -146827,7 +146859,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3655"
+   "3656"
   ],
   "precision": [
    "approximated"
@@ -146863,7 +146895,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3693"
+   "3694"
   ],
   "precision": [
    "approximated"
@@ -146875,7 +146907,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3693"
+   "3694"
   ],
   "precision": [
    "approximated"
@@ -146911,7 +146943,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3710"
+   "3711"
   ],
   "precision": [
    "approximated"
@@ -146923,7 +146955,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3710"
+   "3711"
   ],
   "precision": [
    "approximated"
@@ -146935,7 +146967,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3735"
+   "3736"
   ],
   "precision": [
    "approximated"
@@ -146947,7 +146979,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3735"
+   "3736"
   ],
   "precision": [
    "approximated"
@@ -146959,7 +146991,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3744"
+   "3745"
   ],
   "precision": [
    "approximated"
@@ -146971,7 +147003,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3744"
+   "3745"
   ],
   "precision": [
    "approximated"
@@ -146983,7 +147015,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3775"
+   "3776"
   ],
   "precision": [
    "approximated"
@@ -146995,7 +147027,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3775"
+   "3776"
   ],
   "precision": [
    "approximated"
@@ -147007,7 +147039,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3776"
+   "3777"
   ],
   "precision": [
    "approximated"
@@ -147019,7 +147051,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3776"
+   "3777"
   ],
   "precision": [
    "approximated"
@@ -147031,7 +147063,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3845"
+   "3846"
   ],
   "precision": [
    "approximated"
@@ -147043,7 +147075,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3845"
+   "3846"
   ],
   "precision": [
    "approximated"
@@ -147055,7 +147087,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3862"
+   "3863"
   ],
   "precision": [
    "approximated"
@@ -147067,7 +147099,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3862"
+   "3863"
   ],
   "precision": [
    "approximated"
@@ -147103,7 +147135,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3869"
+   "3870"
   ],
   "precision": [
    "approximated"
@@ -147115,7 +147147,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3869"
+   "3870"
   ],
   "precision": [
    "approximated"
@@ -147127,7 +147159,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3886"
+   "3887"
   ],
   "precision": [
    "approximated"
@@ -147139,7 +147171,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3886"
+   "3887"
   ],
   "precision": [
    "approximated"
@@ -147151,7 +147183,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3892"
+   "3893"
   ],
   "precision": [
    "widened"
@@ -147163,7 +147195,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3892"
+   "3893"
   ],
   "precision": [
    "widened"
@@ -147175,7 +147207,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3908"
+   "3909"
   ],
   "precision": [
    "approximated"
@@ -147187,7 +147219,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3908"
+   "3909"
   ],
   "precision": [
    "approximated"
@@ -147199,7 +147231,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3929"
+   "3930"
   ],
   "precision": [
    "approximated"
@@ -147211,7 +147243,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3929"
+   "3930"
   ],
   "precision": [
    "approximated"
@@ -147223,7 +147255,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3936"
+   "3937"
   ],
   "precision": [
    "approximated"
@@ -147235,18 +147267,6 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3936"
-  ],
-  "precision": [
-   "approximated"
-  ]
- },
- {
-  "url": "https://tibetansports.org/",
-  "engine": "adblock",
-  "oracle": false,
-  "sim": true,
-  "responsible": [
    "3937"
   ],
   "precision": [
@@ -147255,18 +147275,6 @@
  },
  {
   "url": "https://tibetansports.org/",
-  "engine": "adblockparser",
-  "oracle": false,
-  "sim": true,
-  "responsible": [
-   "3937"
-  ],
-  "precision": [
-   "approximated"
-  ]
- },
- {
-  "url": "https://tibetanwomen.org/",
   "engine": "adblock",
   "oracle": false,
   "sim": true,
@@ -147278,7 +147286,7 @@
   ]
  },
  {
-  "url": "https://tibetanwomen.org/",
+  "url": "https://tibetansports.org/",
   "engine": "adblockparser",
   "oracle": false,
   "sim": true,
@@ -147290,12 +147298,36 @@
   ]
  },
  {
+  "url": "https://tibetanwomen.org/",
+  "engine": "adblock",
+  "oracle": false,
+  "sim": true,
+  "responsible": [
+   "3939"
+  ],
+  "precision": [
+   "approximated"
+  ]
+ },
+ {
+  "url": "https://tibetanwomen.org/",
+  "engine": "adblockparser",
+  "oracle": false,
+  "sim": true,
+  "responsible": [
+   "3939"
+  ],
+  "precision": [
+   "approximated"
+  ]
+ },
+ {
   "url": "https://timdir.com/",
   "engine": "adblock",
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3967"
+   "3968"
   ],
   "precision": [
    "approximated"
@@ -147307,7 +147339,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3967"
+   "3968"
   ],
   "precision": [
    "approximated"
@@ -147319,7 +147351,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4079"
+   "4080"
   ],
   "precision": [
    "widened"
@@ -147331,7 +147363,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4079"
+   "4080"
   ],
   "precision": [
    "widened"
@@ -147343,7 +147375,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3979"
+   "3980"
   ],
   "precision": [
    "approximated"
@@ -147355,7 +147387,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3979"
+   "3980"
   ],
   "precision": [
    "approximated"
@@ -147367,7 +147399,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3980"
+   "3981"
   ],
   "precision": [
    "approximated"
@@ -147379,7 +147411,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3980"
+   "3981"
   ],
   "precision": [
    "approximated"
@@ -147391,7 +147423,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3982"
+   "3983"
   ],
   "precision": [
    "approximated"
@@ -147403,7 +147435,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3982"
+   "3983"
   ],
   "precision": [
    "approximated"
@@ -147415,7 +147447,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3987"
+   "3988"
   ],
   "precision": [
    "approximated"
@@ -147427,7 +147459,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3987"
+   "3988"
   ],
   "precision": [
    "approximated"
@@ -147439,7 +147471,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3997"
+   "3998"
   ],
   "precision": [
    "approximated"
@@ -147451,7 +147483,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3997"
+   "3998"
   ],
   "precision": [
    "approximated"
@@ -147487,7 +147519,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4016"
+   "4017"
   ],
   "precision": [
    "approximated"
@@ -147499,7 +147531,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4016"
+   "4017"
   ],
   "precision": [
    "approximated"
@@ -147511,7 +147543,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4019"
+   "4020"
   ],
   "precision": [
    "approximated"
@@ -147523,7 +147555,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4019"
+   "4020"
   ],
   "precision": [
    "approximated"
@@ -147535,7 +147567,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4021"
+   "4022"
   ],
   "precision": [
    "approximated"
@@ -147547,7 +147579,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4021"
+   "4022"
   ],
   "precision": [
    "approximated"
@@ -147559,7 +147591,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4029"
+   "4030"
   ],
   "precision": [
    "approximated"
@@ -147571,7 +147603,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4029"
+   "4030"
   ],
   "precision": [
    "approximated"
@@ -147583,7 +147615,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4031"
+   "4032"
   ],
   "precision": [
    "approximated"
@@ -147595,7 +147627,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4031"
+   "4032"
   ],
   "precision": [
    "approximated"
@@ -147607,7 +147639,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4040"
+   "4041"
   ],
   "precision": [
    "approximated"
@@ -147619,7 +147651,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4040"
+   "4041"
   ],
   "precision": [
    "approximated"
@@ -147631,7 +147663,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4033"
+   "4034"
   ],
   "precision": [
    "approximated"
@@ -147643,7 +147675,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4033"
+   "4034"
   ],
   "precision": [
    "approximated"
@@ -147655,7 +147687,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4055"
+   "4056"
   ],
   "precision": [
    "approximated"
@@ -147667,7 +147699,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4055"
+   "4056"
   ],
   "precision": [
    "approximated"
@@ -147679,7 +147711,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4063"
+   "4064"
   ],
   "precision": [
    "approximated"
@@ -147691,7 +147723,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4063"
+   "4064"
   ],
   "precision": [
    "approximated"
@@ -147703,7 +147735,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4068"
+   "4069"
   ],
   "precision": [
    "approximated"
@@ -147715,18 +147747,6 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4068"
-  ],
-  "precision": [
-   "approximated"
-  ]
- },
- {
-  "url": "https://twiends.com/",
-  "engine": "adblock",
-  "oracle": false,
-  "sim": true,
-  "responsible": [
    "4069"
   ],
   "precision": [
@@ -147735,18 +147755,6 @@
  },
  {
   "url": "https://twiends.com/",
-  "engine": "adblockparser",
-  "oracle": false,
-  "sim": true,
-  "responsible": [
-   "4069"
-  ],
-  "precision": [
-   "approximated"
-  ]
- },
- {
-  "url": "https://twifan.com/",
   "engine": "adblock",
   "oracle": false,
   "sim": true,
@@ -147758,7 +147766,7 @@
   ]
  },
  {
-  "url": "https://twifan.com/",
+  "url": "https://twiends.com/",
   "engine": "adblockparser",
   "oracle": false,
   "sim": true,
@@ -147770,12 +147778,36 @@
   ]
  },
  {
+  "url": "https://twifan.com/",
+  "engine": "adblock",
+  "oracle": false,
+  "sim": true,
+  "responsible": [
+   "4071"
+  ],
+  "precision": [
+   "approximated"
+  ]
+ },
+ {
+  "url": "https://twifan.com/",
+  "engine": "adblockparser",
+  "oracle": false,
+  "sim": true,
+  "responsible": [
+   "4071"
+  ],
+  "precision": [
+   "approximated"
+  ]
+ },
+ {
   "url": "https://twt.tl/",
   "engine": "adblock",
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4084"
+   "4085"
   ],
   "precision": [
    "approximated"
@@ -147787,7 +147819,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4084"
+   "4085"
   ],
   "precision": [
    "approximated"
@@ -147799,7 +147831,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4096"
+   "4097"
   ],
   "precision": [
    "approximated"
@@ -147811,7 +147843,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4096"
+   "4097"
   ],
   "precision": [
    "approximated"
@@ -147823,7 +147855,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4100",
+   "4101",
    "||typepad.com"
   ],
   "precision": [
@@ -147860,7 +147892,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4113"
+   "4114"
   ],
   "precision": [
    "approximated"
@@ -147872,7 +147904,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4113"
+   "4114"
   ],
   "precision": [
    "approximated"
@@ -147884,7 +147916,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4130"
+   "4131"
   ],
   "precision": [
    "approximated"
@@ -147896,7 +147928,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4130"
+   "4131"
   ],
   "precision": [
    "approximated"
@@ -147908,7 +147940,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4132"
+   "4133"
   ],
   "precision": [
    "approximated"
@@ -147920,7 +147952,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4132"
+   "4133"
   ],
   "precision": [
    "approximated"
@@ -147932,7 +147964,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4133"
+   "4134"
   ],
   "precision": [
    "approximated"
@@ -147944,7 +147976,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4133"
+   "4134"
   ],
   "precision": [
    "approximated"
@@ -147956,7 +147988,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4144"
+   "4145"
   ],
   "precision": [
    "approximated"
@@ -147968,7 +148000,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4144"
+   "4145"
   ],
   "precision": [
    "approximated"
@@ -148004,7 +148036,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4170"
+   "4171"
   ],
   "precision": [
    "widened"
@@ -148016,7 +148048,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4170"
+   "4171"
   ],
   "precision": [
    "widened"
@@ -148052,7 +148084,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4210"
+   "4211"
   ],
   "precision": [
    "approximated"
@@ -148064,7 +148096,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4210"
+   "4211"
   ],
   "precision": [
    "approximated"
@@ -148076,7 +148108,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4216"
+   "4217"
   ],
   "precision": [
    "approximated"
@@ -148088,7 +148120,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4216"
+   "4217"
   ],
   "precision": [
    "approximated"
@@ -148148,7 +148180,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4221"
+   "4222"
   ],
   "precision": [
    "approximated"
@@ -148160,7 +148192,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4221"
+   "4222"
   ],
   "precision": [
    "approximated"
@@ -148172,7 +148204,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4224"
+   "4225"
   ],
   "precision": [
    "approximated"
@@ -148184,7 +148216,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4224"
+   "4225"
   ],
   "precision": [
    "approximated"
@@ -148196,7 +148228,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -148208,7 +148240,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4272"
+   "4273"
   ],
   "precision": [
    "widened"
@@ -148220,7 +148252,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4303"
+   "4304"
   ],
   "precision": [
    "approximated"
@@ -148232,7 +148264,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4303"
+   "4304"
   ],
   "precision": [
    "approximated"
@@ -148244,7 +148276,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4308"
+   "4309"
   ],
   "precision": [
    "approximated"
@@ -148256,7 +148288,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4308"
+   "4309"
   ],
   "precision": [
    "approximated"
@@ -148268,7 +148300,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4310"
+   "4311"
   ],
   "precision": [
    "approximated"
@@ -148280,7 +148312,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4310"
+   "4311"
   ],
   "precision": [
    "approximated"
@@ -148316,7 +148348,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4365"
+   "4366"
   ],
   "precision": [
    "widened"
@@ -148328,7 +148360,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4365"
+   "4366"
   ],
   "precision": [
    "widened"
@@ -148340,7 +148372,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4386"
+   "4387"
   ],
   "precision": [
    "approximated"
@@ -148352,7 +148384,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4386"
+   "4387"
   ],
   "precision": [
    "approximated"
@@ -148604,7 +148636,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3002"
+   "3003"
   ],
   "precision": [
    "approximated"
@@ -148616,7 +148648,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3002"
+   "3003"
   ],
   "precision": [
    "approximated"
@@ -148628,7 +148660,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3224"
+   "3225"
   ],
   "precision": [
    "approximated"
@@ -148640,7 +148672,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3224"
+   "3225"
   ],
   "precision": [
    "approximated"
@@ -148652,7 +148684,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3584"
+   "3585"
   ],
   "precision": [
    "approximated"
@@ -148664,7 +148696,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3584"
+   "3585"
   ],
   "precision": [
    "approximated"
@@ -148676,7 +148708,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -148688,7 +148720,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3676"
+   "3677"
   ],
   "precision": [
    "widened"
@@ -148700,7 +148732,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3847"
+   "3848"
   ],
   "precision": [
    "widened"
@@ -148712,7 +148744,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3847"
+   "3848"
   ],
   "precision": [
    "widened"
@@ -148724,7 +148756,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3856"
+   "3857"
   ],
   "precision": [
    "widened"
@@ -148736,7 +148768,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "3856"
+   "3857"
   ],
   "precision": [
    "widened"
@@ -148748,7 +148780,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4302"
+   "4303"
   ],
   "precision": [
    "approximated"
@@ -148760,7 +148792,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4302"
+   "4303"
   ],
   "precision": [
    "approximated"
@@ -148796,7 +148828,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4419"
+   "4420"
   ],
   "precision": [
    "approximated"
@@ -148808,7 +148840,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4419"
+   "4420"
   ],
   "precision": [
    "approximated"
@@ -148820,7 +148852,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4424"
+   "4425"
   ],
   "precision": [
    "approximated"
@@ -148832,7 +148864,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4424"
+   "4425"
   ],
   "precision": [
    "approximated"
@@ -148844,7 +148876,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4441"
+   "4442"
   ],
   "precision": [
    "approximated"
@@ -148856,7 +148888,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4441"
+   "4442"
   ],
   "precision": [
    "approximated"
@@ -148868,7 +148900,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4443"
+   "4444"
   ],
   "precision": [
    "approximated"
@@ -148880,7 +148912,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4443"
+   "4444"
   ],
   "precision": [
    "approximated"
@@ -148892,7 +148924,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4472"
+   "4473"
   ],
   "precision": [
    "approximated"
@@ -148904,7 +148936,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4472"
+   "4473"
   ],
   "precision": [
    "approximated"
@@ -148916,7 +148948,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4527"
+   "4528"
   ],
   "precision": [
    "approximated"
@@ -148928,7 +148960,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4527"
+   "4528"
   ],
   "precision": [
    "approximated"
@@ -148940,7 +148972,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4528"
+   "4529"
   ],
   "precision": [
    "approximated"
@@ -148952,7 +148984,7 @@
   "oracle": false,
   "sim": true,
   "responsible": [
-   "4528"
+   "4529"
   ],
   "precision": [
    "approximated"
