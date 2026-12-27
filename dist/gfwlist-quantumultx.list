@@ -235,6 +235,7 @@ host-suffix, aniscartujo.com, proxy
 host-suffix, annas-archive.gd, proxy
 host-suffix, annas-archive.gl, proxy
 host-suffix, annas-archive.pk, proxy
+host-suffix, anntw.com, proxy
 host-suffix, anobii.com, proxy
 host-suffix, anonfiles.com, proxy
 host-suffix, anonymouse.org, proxy
@@ -318,6 +319,7 @@ host-suffix, asianfanfics.com, proxy
 host-suffix, asiansexdiary.com, proxy
 host-suffix, asiaone.com, proxy
 host-suffix, asiasociety.org, proxy
+host-suffix, asiatimes.com, proxy
 host-suffix, ask.com, proxy
 host-suffix, askstudent.com, proxy
 host-suffix, askynz.net, proxy
@@ -572,10 +574,12 @@ host-suffix, bullog.org, proxy
 host-suffix, bullogger.com, proxy
 host-suffix, bumingbai.net, proxy
 host-suffix, bunbunhk.com, proxy
+host-suffix, bunshun.jp, proxy
 host-suffix, busayari.com, proxy
 host-suffix, business-humanrights.org, proxy
 host-suffix, business.page, proxy
 host-suffix, businessinsider.com, proxy
+host-suffix, businessinsider.jp, proxy
 host-suffix, businesstoday.com.tw, proxy
 host-suffix, busu.org, proxy
 host-suffix, buygpt.pro, proxy
@@ -657,6 +661,7 @@ host-suffix, cdn.seatguru.com, proxy
 host-suffix, cdn.softlayer.net, proxy
 host-suffix, cdn.statically.io, proxy
 host-suffix, cdninstagram.com, proxy
+host-suffix, cdns.com.tw, proxy
 host-suffix, cdp1998.org, proxy
 host-suffix, cdp2006.org, proxy
 host-suffix, cdpeu.org, proxy
@@ -697,6 +702,8 @@ host-suffix, chenpokong.com, proxy
 host-suffix, chenpokongvip.com, proxy
 host-suffix, cherrysave.com, proxy
 host-suffix, chhongbi.org, proxy
+host-suffix, chiangraitimes.com, proxy
+host-suffix, chibanippo.co.jp, proxy
 host-suffix, chii.in, proxy
 host-suffix, china-mmm.net, proxy
 host-suffix, china-review.com.ua, proxy
@@ -753,6 +760,7 @@ host-suffix, chromecast.com, proxy
 host-suffix, chromeexperiments.com, proxy
 host-suffix, chromestatus.com, proxy
 host-suffix, cht.com.tw, proxy
+host-suffix, chugoku-np.co.jp, proxy
 host-suffix, ci-en.jp, proxy
 host-suffix, cia.gov, proxy
 host-suffix, cici.com, proxy
@@ -807,6 +815,7 @@ host-suffix, cn.theaustralian.com.au, proxy
 host-suffix, cna.com.tw, proxy
 host-suffix, cnbeta.com.tw, proxy
 host-suffix, cnd.org, proxy
+host-suffix, cnews.com.tw, proxy
 host-suffix, cnnews.chosun.com, proxy
 host-suffix, cnpolitics.org, proxy
 host-suffix, cnyes.com, proxy
@@ -972,6 +981,7 @@ host-suffix, devio.us, proxy
 host-suffix, devpn.com, proxy
 host-suffix, devv.ai, proxy
 host-suffix, dh.net, proxy
+host-suffix, diamond.jp, proxy
 host-suffix, diaoyuislands.org, proxy
 host-suffix, digiland.tw, proxy
 host-suffix, digisfera.com, proxy
@@ -1490,6 +1500,7 @@ host-suffix, gle, proxy
 host-suffix, global.bing.com, proxy
 host-suffix, global.ssl.fastly.net, proxy
 host-suffix, globaljihad.net, proxy
+host-suffix, globalnewstv.com.tw, proxy
 host-suffix, globalrescue.net, proxy
 host-suffix, globalvoices.org, proxy
 host-suffix, globalvoicesonline.org, proxy
@@ -1799,6 +1810,7 @@ host-suffix, guaguass.com, proxy
 host-suffix, guangming.com.my, proxy
 host-suffix, guishan.org, proxy
 host-suffix, gumroad.com, proxy
+host-suffix, gunosy.com, proxy
 host-suffix, gunsamerica.com, proxy
 host-suffix, gutteruncensored.com, proxy
 host-suffix, gvlib.com, proxy
@@ -1903,6 +1915,7 @@ host-suffix, hmvdigital.ca, proxy
 host-suffix, hmvdigital.com, proxy
 host-suffix, hnjhj.com, proxy
 host-suffix, hojemacau.com.mo, proxy
+host-suffix, hokkaido-np.co.jp, proxy
 host-suffix, hola.com, proxy
 host-suffix, hola.org, proxy
 host-suffix, hole.thu.monster, proxy
@@ -1978,6 +1991,7 @@ host-suffix, hybrid-analysis.com, proxy
 host-suffix, hyperbeam.com, proxy
 host-suffix, hyperrate.com, proxy
 host-suffix, hypothes.is, proxy
+host-suffix, i-meihua.com, proxy
 host-suffix, i.111666.best, proxy
 host-suffix, i.lithium.com, proxy
 host-suffix, i2p2.de, proxy
@@ -2118,6 +2132,7 @@ host-suffix, iwara.tv, proxy
 host-suffix, ixquick.com, proxy
 host-suffix, iyouport.com, proxy
 host-suffix, iyouport.org, proxy
+host-suffix, j-cast.com, proxy
 host-suffix, j.mp, proxy
 host-suffix, jable.tv, proxy
 host-suffix, jamestown.org, proxy
@@ -2139,6 +2154,7 @@ host-suffix, javhuge.com, proxy
 host-suffix, javlibrary.com, proxy
 host-suffix, javmobile.net, proxy
 host-suffix, javseen.com, proxy
+host-suffix, jbpress.ismedia.jp, proxy
 host-suffix, jcpenney.com, proxy
 host-suffix, jex.com, proxy
 host-suffix, jgoodies.com, proxy
@@ -2184,6 +2200,7 @@ host-suffix, kagyuoffice.org, proxy
 host-suffix, kagyuoffice.org.tw, proxy
 host-suffix, kakao.com, proxy
 host-suffix, kanald.com.tr, proxy
+host-suffix, kanaloco.jp, proxy
 host-suffix, kannewyork.com, proxy
 host-suffix, kanshifang.com, proxy
 host-suffix, kantie.org, proxy
@@ -2221,6 +2238,7 @@ host-suffix, kk-whys.co.jp, proxy
 host-suffix, kkbox.com, proxy
 host-suffix, kknews.cc, proxy
 host-suffix, knowyourmeme.com, proxy
+host-suffix, kobe-np.co.jp, proxy
 host-suffix, kobo.com, proxy
 host-suffix, kobobooks.com, proxy
 host-suffix, kompozer.net, proxy
@@ -2240,6 +2258,7 @@ host-suffix, kurtmunger.com, proxy
 host-suffix, kwcg.ca, proxy
 host-suffix, kwongwah.com.my, proxy
 host-suffix, kxsw.life, proxy
+host-suffix, kyoto-np.co.jp, proxy
 host-suffix, kzaobao.com, proxy
 host-suffix, kzeng.info, proxy
 host-suffix, lab.skk.moe, proxy
@@ -2381,6 +2400,7 @@ host-suffix, madrau.com, proxy
 host-suffix, madthumbs.com, proxy
 host-suffix, mahjongsoul.com, proxy
 host-suffix, main-ecnpaper-economist.content.pugpig.com, proxy
+host-suffix, mainichi.jp, proxy
 host-suffix, maiplus.com, proxy
 host-suffix, makemymood.com, proxy
 host-suffix, mandiant.com, proxy
@@ -2640,7 +2660,9 @@ host-suffix, newhighlandvision.com, proxy
 host-suffix, newindianexpress.com, proxy
 host-suffix, newmitbbs.com, proxy
 host-suffix, news.ebc.net.tw, proxy
+host-suffix, news.livedoor.com, proxy
 host-suffix, news.mt.co.kr, proxy
+host-suffix, news.ntv.co.jp, proxy
 host-suffix, news.seehua.com, proxy
 host-suffix, news.tvbs.com.tw, proxy
 host-suffix, news.ycombinator.com, proxy
@@ -2648,8 +2670,10 @@ host-suffix, news1.kr, proxy
 host-suffix, news18.com, proxy
 host-suffix, newsancai.com, proxy
 host-suffix, newsblur.com, proxy
+host-suffix, newsdig.tbs.co.jp, proxy
 host-suffix, newshub.co.nz, proxy
 host-suffix, newsmax.com, proxy
+host-suffix, newspicks.com, proxy
 host-suffix, newstamago.com, proxy
 host-suffix, newstapa.org, proxy
 host-suffix, newstatesman.com, proxy
@@ -2679,6 +2703,7 @@ host-suffix, nic.cz.cc, proxy
 host-suffix, nic.gov, proxy
 host-suffix, nicoseiga.jp, proxy
 host-suffix, nicovideo.jp, proxy
+host-suffix, nifty.com, proxy
 host-suffix, nightswatch.top, proxy
 host-suffix, nikke-en.com, proxy
 host-suffix, nikke-jp.com, proxy
@@ -2687,6 +2712,7 @@ host-suffix, nikke.hotcool.tw, proxy
 host-suffix, nikkei.com, proxy
 host-suffix, ninjaproxy.ninja, proxy
 host-suffix, nirsoft.net, proxy
+host-suffix, nishinippon.co.jp, proxy
 host-suffix, nitter.cc, proxy
 host-suffix, nitter.net, proxy
 host-suffix, niu.moe, proxy
@@ -2763,6 +2789,7 @@ host-suffix, ok.ru, proxy
 host-suffix, okayfreedom.com, proxy
 host-suffix, okcoin.com, proxy
 host-suffix, okex.com, proxy
+host-suffix, okinawatimes.co.jp, proxy
 host-suffix, okk.tw, proxy
 host-suffix, oklink.com, proxy
 host-suffix, okpool.me, proxy
@@ -2928,6 +2955,7 @@ host-suffix, pinterest.nz, proxy
 host-suffix, pinterest.ph, proxy
 host-suffix, pinterest.pt, proxy
 host-suffix, pinterest.se, proxy
+host-suffix, pinview.com.tw, proxy
 host-suffix, pixeldrain.com, proxy
 host-suffix, pixelqi.com, proxy
 host-suffix, pixiv.net, proxy
@@ -2996,6 +3024,7 @@ host-suffix, premproxy.com, proxy
 host-suffix, presentation.new, proxy
 host-suffix, presentationzen.com, proxy
 host-suffix, president.ir, proxy
+host-suffix, president.jp, proxy
 host-suffix, presidentlee.tw, proxy
 host-suffix, prestige-av.com, proxy
 host-suffix, primevideo.com, proxy
@@ -3329,9 +3358,11 @@ host-suffix, slickvpn.com, proxy
 host-suffix, slides.com, proxy
 host-suffix, slides.new, proxy
 host-suffix, slideshare.net, proxy
+host-suffix, slownews.com, proxy
 host-suffix, slutmoonbeam.com, proxy
 host-suffix, sm-miracle.com, proxy
 host-suffix, smartdnsproxy.com, proxy
+host-suffix, smartnews.com, proxy
 host-suffix, smh.com.au, proxy
 host-suffix, smn.news, proxy
 host-suffix, snapseed.com, proxy
@@ -3510,6 +3541,7 @@ host-suffix, taiwanhot.net, proxy
 host-suffix, taiwanjustice.net, proxy
 host-suffix, taiwanncf.org.tw, proxy
 host-suffix, taiwannews.com.tw, proxy
+host-suffix, taiwantimes.com.tw, proxy
 host-suffix, taiwantoday.tw, proxy
 host-suffix, taiwantt.org.tw, proxy
 host-suffix, talkatone.com, proxy
@@ -3524,6 +3556,7 @@ host-suffix, tapanwap.com, proxy
 host-suffix, tapatalk.com, proxy
 host-suffix, taptap.io, proxy
 host-suffix, tardigrade.io, proxy
+host-suffix, taronews.tw, proxy
 host-suffix, tarr.uspto.gov, proxy
 host-suffix, taup.net, proxy
 host-suffix, taweet.com, proxy
@@ -3565,6 +3598,9 @@ host-suffix, tfiflve.com, proxy
 host-suffix, tg-me.com, proxy
 host-suffix, tg.dev, proxy
 host-suffix, tgstat.com, proxy
+host-suffix, thaiexaminer.com, proxy
+host-suffix, thaipbsworld.com, proxy
+host-suffix, thaipublica.org, proxy
 host-suffix, the-sun.com, proxy
 host-suffix, theatlantic.com, proxy
 host-suffix, theatrum-belli.com, proxy
@@ -3715,6 +3751,7 @@ host-suffix, togetter.com, proxy
 host-suffix, token.im, proxy
 host-suffix, tokenlon.im, proxy
 host-suffix, tokenplus.app, proxy
+host-suffix, tokyo-np.co.jp, proxy
 host-suffix, tokyo-porn-tube.com, proxy
 host-suffix, tokyocn.com, proxy
 host-suffix, tomp3.cc, proxy
@@ -3853,6 +3890,7 @@ host-suffix, twt.tl, proxy
 host-suffix, twtkr.com, proxy
 host-suffix, twttr.com, proxy
 host-suffix, tx.me, proxy
+host-suffix, txbiz.tv-tokyo.co.jp, proxy
 host-suffix, tybio.com.tw, proxy
 host-suffix, tycool.com, proxy
 host-suffix, typepad.com, proxy
@@ -4097,6 +4135,7 @@ host-suffix, weights.com, proxy
 host-suffix, weijingsheng.org, proxy
 host-suffix, weiming.info, proxy
 host-suffix, weisuo.ws, proxy
+host-suffix, welib.gl, proxy
 host-suffix, welt.de, proxy
 host-suffix, wemigrate.org, proxy
 host-suffix, wengewang.org, proxy
@@ -4232,6 +4271,7 @@ host-suffix, www.wan-press.org, proxy
 host-suffix, www.websnapr.com, proxy
 host-suffix, www.xicons.org, proxy
 host-suffix, www.zensur.freerk.com, proxy
+host-suffix, www3.nhk.or.jp, proxy
 host-suffix, wxw.cat, proxy
 host-suffix, wxw.moe, proxy
 host-suffix, x-art.com, proxy
@@ -4337,6 +4377,7 @@ host-suffix, yizhihongxing.com, proxy
 host-suffix, yobit.net, proxy
 host-suffix, yobt.tv, proxy
 host-suffix, yogichen.org, proxy
+host-suffix, yomiuri.co.jp, proxy
 host-suffix, you-get.org, proxy
 host-suffix, you.com, proxy
 host-suffix, youjizz.com, proxy
